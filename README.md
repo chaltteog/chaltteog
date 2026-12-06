@@ -1,7 +1,7 @@
 # 💻 Kwon Hyeok Jin (Chaltteog)
-### 안녕하세요. 백엔드 개발자 권혁진입니다. 🧛🏻‍♂️
-엔지니어 및 QA 부터 시작하여 FrontEnd, Window Application 까지  
-전체적인 개발과 운영을 경험했으며, 현재는 BackEnd, Client-Server 개발을 주로 하는 개발자입니다.
+### 안녕하세요. 운영 엔지니어 권혁진입니다. 🧛🏻‍♂️
+기술지원 엔지니어와 백엔드·프론트엔드 개발을 거쳐, 현재는 Atlassian(Jira, Confluence)을 운영하고 있습니다.
+SAML·AD 연동과 계정·라이선스 관리, 운영 문서화, API·스크립트·AI를 활용한 반복 업무 자동화를 주로 합니다.
 <br/>
 
 ## 🔭Career
